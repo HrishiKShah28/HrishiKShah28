@@ -1,16 +1,13 @@
-## Hi there 👋
+I’m an AIML and Data Science enthusiast passionate about building real-world solutions that bridge machine learning and practical deployment. My work spans computer vision, NLP, and predictive analytics, with hands-on experience in developing end-to-end systems — from data preprocessing and model design to API integration and interactive dashboards.
 
-<!--
-**HrishiKShah28/HrishiKShah28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy combining AI/ML research concepts with clean, production-ready engineering, and I’m currently exploring efficient model deployment, data pipelines, and open-source collaboration.
 
-Here are some ideas to get you started:
+🚀 Selected Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Crop Disease Identification (MobileNetV2) – Deep learning model for early detection of crop diseases from leaf images.
+
+Predictive Maintenance Sensor – ML system to predict equipment failures from sensor data for early fault detection.
+
+Bike Sharing Demand Forecast – Regression-based ML model to forecast bike rental demand using weather and seasonal data.
+
+Smart Waste Management Dashboard – EDA-based interactive dashboard to optimize waste collection routes using predictive analytics.
